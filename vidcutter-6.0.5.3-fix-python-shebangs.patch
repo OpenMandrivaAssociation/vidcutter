@@ -1,0 +1,243 @@
+diff -rupN vidcutter-6.0.5.3.old/_build/pyinstaller/version.py vidcutter-6.0.5.3/_build/pyinstaller/version.py
+--- vidcutter-6.0.5.3.old/_build/pyinstaller/version.py	2024-08-31 08:30:59.000000000 +0200
++++ vidcutter-6.0.5.3/_build/pyinstaller/version.py	2026-12-18 16:39:25.280391210 +0100
+@@ -1,4 +1,4 @@
+-#!/usr/bin/env python3
++#!/usr/bin/python3
+ # -*- coding: utf-8 -*-
+ 
+ import sys
+diff -rupN vidcutter-6.0.5.3.old/helpers.py vidcutter-6.0.5.3/helpers.py
+--- vidcutter-6.0.5.3.old/helpers.py	2024-08-31 08:30:59.000000000 +0200
++++ vidcutter-6.0.5.3/helpers.py	2026-12-18 16:39:37.808773507 +0100
+@@ -1,4 +1,4 @@
+-#!/usr/bin/env python3
++#!/usr/bin/python3
+ # -*- coding: utf-8 -*-
+ 
+ #######################################################################
+diff -rupN vidcutter-6.0.5.3.old/setup.py vidcutter-6.0.5.3/setup.py
+--- vidcutter-6.0.5.3.old/setup.py	2024-08-31 08:30:59.000000000 +0200
++++ vidcutter-6.0.5.3/setup.py	2026-12-18 16:39:48.976926449 +0100
+@@ -1,4 +1,4 @@
+-#!/usr/bin/env python3
++#!/usr/bin/python3
+ # -*- coding: utf-8 -*-
+ 
+ #######################################################################
+diff -rupN vidcutter-6.0.5.3.old/vidcutter/about.py vidcutter-6.0.5.3/vidcutter/about.py
+--- vidcutter-6.0.5.3.old/vidcutter/about.py	2024-08-31 08:30:59.000000000 +0200
++++ vidcutter-6.0.5.3/vidcutter/about.py	2026-12-18 16:41:34.597558301 +0100
+@@ -1,4 +1,4 @@
+-# #!/usr/bin/env python3
++# #!/usr/bin/python3
+ # -*- coding: utf-8 -*-
+ 
+ #######################################################################
+diff -rupN vidcutter-6.0.5.3.old/vidcutter/changelog.py vidcutter-6.0.5.3/vidcutter/changelog.py
+--- vidcutter-6.0.5.3.old/vidcutter/changelog.py	2024-08-31 08:30:59.000000000 +0200
++++ vidcutter-6.0.5.3/vidcutter/changelog.py	2026-12-18 16:41:29.677588234 +0100
+@@ -1,4 +1,4 @@
+-#!/usr/bin/env python3
++#!/usr/bin/python3
+ # -*- coding: utf-8 -*-
+ 
+ #
+diff -rupN vidcutter-6.0.5.3.old/vidcutter/__init__.py vidcutter-6.0.5.3/vidcutter/__init__.py
+--- vidcutter-6.0.5.3.old/vidcutter/__init__.py	2024-08-31 08:30:59.000000000 +0200
++++ vidcutter-6.0.5.3/vidcutter/__init__.py	2026-12-18 16:41:50.677581403 +0100
+@@ -1,4 +1,4 @@
+-#!/usr/bin/env python3
++#!/usr/bin/python3
+ # -*- coding: utf-8 -*-
+ 
+ #######################################################################
+diff -rupN vidcutter-6.0.5.3.old/vidcutter/libs/config.py vidcutter-6.0.5.3/vidcutter/libs/config.py
+--- vidcutter-6.0.5.3.old/vidcutter/libs/config.py	2024-08-31 08:30:59.000000000 +0200
++++ vidcutter-6.0.5.3/vidcutter/libs/config.py	2026-12-18 16:43:17.741719956 +0100
+@@ -1,4 +1,4 @@
+-#!/usr/bin/env python3
++#!/usr/bin/python3
+ # -*- coding: utf-8 -*-
+ 
+ #######################################################################
+diff -rupN vidcutter-6.0.5.3.old/vidcutter/libs/ffmetadata.py vidcutter-6.0.5.3/vidcutter/libs/ffmetadata.py
+--- vidcutter-6.0.5.3.old/vidcutter/libs/ffmetadata.py	2024-08-31 08:30:59.000000000 +0200
++++ vidcutter-6.0.5.3/vidcutter/libs/ffmetadata.py	2026-12-18 16:43:12.651781096 +0100
+@@ -1,4 +1,4 @@
+-#!/usr/bin/env python3
++#!/usr/bin/python3
+ # -*- coding: utf-8 -*-
+ 
+ #######################################################################
+diff -rupN vidcutter-6.0.5.3.old/vidcutter/libs/graphicseffects.py vidcutter-6.0.5.3/vidcutter/libs/graphicseffects.py
+--- vidcutter-6.0.5.3.old/vidcutter/libs/graphicseffects.py	2024-08-31 08:30:59.000000000 +0200
++++ vidcutter-6.0.5.3/vidcutter/libs/graphicseffects.py	2026-12-18 16:43:07.329651613 +0100
+@@ -1,4 +1,4 @@
+-#!/usr/bin/env python3
++#!/usr/bin/python3
+ # -*- coding: utf-8 -*-
+ 
+ #######################################################################
+diff -rupN vidcutter-6.0.5.3.old/vidcutter/libs/mpvwidget.py vidcutter-6.0.5.3/vidcutter/libs/mpvwidget.py
+--- vidcutter-6.0.5.3.old/vidcutter/libs/mpvwidget.py	2024-08-31 08:30:59.000000000 +0200
++++ vidcutter-6.0.5.3/vidcutter/libs/mpvwidget.py	2026-12-18 16:43:01.507957095 +0100
+@@ -1,4 +1,4 @@
+-#!/usr/bin/env python3
++#!/usr/bin/python3
+ # -*- coding: utf-8 -*-
+ 
+ #######################################################################
+diff -rupN vidcutter-6.0.5.3.old/vidcutter/libs/munch.py vidcutter-6.0.5.3/vidcutter/libs/munch.py
+--- vidcutter-6.0.5.3.old/vidcutter/libs/munch.py	2024-08-31 08:30:59.000000000 +0200
++++ vidcutter-6.0.5.3/vidcutter/libs/munch.py	2026-12-18 16:42:55.817746640 +0100
+@@ -1,4 +1,4 @@
+-#!/usr/bin/env python3
++#!/usr/bin/python3
+ # -*- coding: utf-8 -*-
+ 
+ """ Munch is a subclass of dict with attribute-style access.
+diff -rupN vidcutter-6.0.5.3.old/vidcutter/libs/notifications.py vidcutter-6.0.5.3/vidcutter/libs/notifications.py
+--- vidcutter-6.0.5.3.old/vidcutter/libs/notifications.py	2024-08-31 08:30:59.000000000 +0200
++++ vidcutter-6.0.5.3/vidcutter/libs/notifications.py	2026-12-18 16:42:49.427861475 +0100
+@@ -1,4 +1,4 @@
+-#!/usr/bin/env python3
++#!/usr/bin/python3
+ # -*- coding: utf-8 -*-
+ 
+ #######################################################################
+diff -rupN vidcutter-6.0.5.3.old/vidcutter/libs/singleapplication.py vidcutter-6.0.5.3/vidcutter/libs/singleapplication.py
+--- vidcutter-6.0.5.3.old/vidcutter/libs/singleapplication.py	2024-08-31 08:30:59.000000000 +0200
++++ vidcutter-6.0.5.3/vidcutter/libs/singleapplication.py	2026-12-18 16:42:44.367762746 +0100
+@@ -1,4 +1,4 @@
+-#!/usr/bin/env python3
++#!/usr/bin/python3
+ # -*- coding: utf-8 -*-
+ 
+ #######################################################################
+diff -rupN vidcutter-6.0.5.3.old/vidcutter/libs/taskbarprogress.py vidcutter-6.0.5.3/vidcutter/libs/taskbarprogress.py
+--- vidcutter-6.0.5.3.old/vidcutter/libs/taskbarprogress.py	2024-08-31 08:30:59.000000000 +0200
++++ vidcutter-6.0.5.3/vidcutter/libs/taskbarprogress.py	2026-12-18 16:42:39.295916418 +0100
+@@ -1,4 +1,4 @@
+-#!/usr/bin/env python3
++#!/usr/bin/python3
+ # -*- coding: utf-8 -*-
+ 
+ #######################################################################
+diff -rupN vidcutter-6.0.5.3.old/vidcutter/libs/videoservice.py vidcutter-6.0.5.3/vidcutter/libs/videoservice.py
+--- vidcutter-6.0.5.3.old/vidcutter/libs/videoservice.py	2024-08-31 08:30:59.000000000 +0200
++++ vidcutter-6.0.5.3/vidcutter/libs/videoservice.py	2026-12-18 16:42:34.299675107 +0100
+@@ -1,4 +1,4 @@
+-#!/usr/bin/env python3
++#!/usr/bin/python3
+ # -*- coding: utf-8 -*-
+ 
+ #######################################################################
+diff -rupN vidcutter-6.0.5.3.old/vidcutter/libs/widgets.py vidcutter-6.0.5.3/vidcutter/libs/widgets.py
+--- vidcutter-6.0.5.3.old/vidcutter/libs/widgets.py	2024-08-31 08:30:59.000000000 +0200
++++ vidcutter-6.0.5.3/vidcutter/libs/widgets.py	2026-12-18 16:42:28.815870554 +0100
+@@ -1,4 +1,4 @@
+-#!/usr/bin/env python3
++#!/usr/bin/python3
+ # -*- coding: utf-8 -*-
+ 
+ #######################################################################
+diff -rupN vidcutter-6.0.5.3.old/vidcutter/__main__.py vidcutter-6.0.5.3/vidcutter/__main__.py
+--- vidcutter-6.0.5.3.old/vidcutter/__main__.py	2024-08-31 08:30:59.000000000 +0200
++++ vidcutter-6.0.5.3/vidcutter/__main__.py	2026-12-18 16:41:39.449503436 +0100
+@@ -1,4 +1,4 @@
+-#!/usr/bin/env python3
++#!/usr/bin/python3
+ # -*- coding: utf-8 -*-
+ 
+ #######################################################################
+diff -rupN vidcutter-6.0.5.3.old/vidcutter/mediainfo.py vidcutter-6.0.5.3/vidcutter/mediainfo.py
+--- vidcutter-6.0.5.3.old/vidcutter/mediainfo.py	2024-08-31 08:30:59.000000000 +0200
++++ vidcutter-6.0.5.3/vidcutter/mediainfo.py	2026-12-18 16:41:24.709584505 +0100
+@@ -1,4 +1,4 @@
+-#!/usr/bin/env python3
++#!/usr/bin/python3
+ # -*- coding: utf-8 -*-
+ 
+ #######################################################################
+diff -rupN vidcutter-6.0.5.3.old/vidcutter/mediastream.py vidcutter-6.0.5.3/vidcutter/mediastream.py
+--- vidcutter-6.0.5.3.old/vidcutter/mediastream.py	2024-08-31 08:30:59.000000000 +0200
++++ vidcutter-6.0.5.3/vidcutter/mediastream.py	2026-12-18 16:41:18.465556457 +0100
+@@ -1,4 +1,4 @@
+-#!/usr/bin/env python3
++#!/usr/bin/python3
+ # -*- coding: utf-8 -*-
+ 
+ #######################################################################
+diff -rupN vidcutter-6.0.5.3.old/vidcutter/settings.py vidcutter-6.0.5.3/vidcutter/settings.py
+--- vidcutter-6.0.5.3.old/vidcutter/settings.py	2024-08-31 08:30:59.000000000 +0200
++++ vidcutter-6.0.5.3/vidcutter/settings.py	2026-12-18 16:41:12.777660911 +0100
+@@ -1,4 +1,4 @@
+-#!/usr/bin/env python3
++#!/usr/bin/python3
+ # -*- coding: utf-8 -*-
+ 
+ #######################################################################
+diff -rupN vidcutter-6.0.5.3.old/vidcutter/updater.py vidcutter-6.0.5.3/vidcutter/updater.py
+--- vidcutter-6.0.5.3.old/vidcutter/updater.py	2024-08-31 08:30:59.000000000 +0200
++++ vidcutter-6.0.5.3/vidcutter/updater.py	2026-12-18 16:41:07.043664561 +0100
+@@ -1,4 +1,4 @@
+-#!/usr/bin/env python3
++#!/usr/bin/python3
+ # -*- coding: utf-8 -*-
+ 
+ #######################################################################
+diff -rupN vidcutter-6.0.5.3.old/vidcutter/videoconsole.py vidcutter-6.0.5.3/vidcutter/videoconsole.py
+--- vidcutter-6.0.5.3.old/vidcutter/videoconsole.py	2024-08-31 08:30:59.000000000 +0200
++++ vidcutter-6.0.5.3/vidcutter/videoconsole.py	2026-12-18 16:41:01.261709676 +0100
+@@ -1,4 +1,4 @@
+-#!/usr/bin/env python3
++#!/usr/bin/python3
+ # -*- coding: utf-8 -*-
+ 
+ #######################################################################
+diff -rupN vidcutter-6.0.5.3.old/vidcutter/videocutter.py vidcutter-6.0.5.3/vidcutter/videocutter.py
+--- vidcutter-6.0.5.3.old/vidcutter/videocutter.py	2024-08-31 08:30:59.000000000 +0200
++++ vidcutter-6.0.5.3/vidcutter/videocutter.py	2026-12-18 16:40:55.379661317 +0100
+@@ -1,4 +1,4 @@
+-#!/usr/bin/env python3
++#!/usr/bin/python3
+ # -*- coding: utf-8 -*-
+ 
+ #######################################################################
+diff -rupN vidcutter-6.0.5.3.old/vidcutter/videolist.py vidcutter-6.0.5.3/vidcutter/videolist.py
+--- vidcutter-6.0.5.3.old/vidcutter/videolist.py	2024-08-31 08:30:59.000000000 +0200
++++ vidcutter-6.0.5.3/vidcutter/videolist.py	2026-12-18 16:40:49.593562004 +0100
+@@ -1,4 +1,4 @@
+-#!/usr/bin/env python3
++#!/usr/bin/python3
+ # -*- coding: utf-8 -*-
+ 
+ #######################################################################
+diff -rupN vidcutter-6.0.5.3.old/vidcutter/videoslider.py vidcutter-6.0.5.3/vidcutter/videoslider.py
+--- vidcutter-6.0.5.3.old/vidcutter/videoslider.py	2024-08-31 08:30:59.000000000 +0200
++++ vidcutter-6.0.5.3/vidcutter/videoslider.py	2026-12-18 16:40:40.373556538 +0100
+@@ -1,4 +1,4 @@
+-#!/usr/bin/env python3
++#!/usr/bin/python3
+ # -*- coding: utf-8 -*-
+ 
+ #######################################################################
+diff -rupN vidcutter-6.0.5.3.old/vidcutter/videosliderwidget.py vidcutter-6.0.5.3/vidcutter/videosliderwidget.py
+--- vidcutter-6.0.5.3.old/vidcutter/videosliderwidget.py	2024-08-31 08:30:59.000000000 +0200
++++ vidcutter-6.0.5.3/vidcutter/videosliderwidget.py	2026-12-18 16:40:29.635536906 +0100
+@@ -1,4 +1,4 @@
+-#!/usr/bin/env python3
++#!/usr/bin/python3
+ # -*- coding: utf-8 -*-
+ 
+ #
+diff -rupN vidcutter-6.0.5.3.old/vidcutter/videostyle.py vidcutter-6.0.5.3/vidcutter/videostyle.py
+--- vidcutter-6.0.5.3.old/vidcutter/videostyle.py	2024-08-31 08:30:59.000000000 +0200
++++ vidcutter-6.0.5.3/vidcutter/videostyle.py	2026-12-18 16:40:21.131727223 +0100
+@@ -1,4 +1,4 @@
+-#!/usr/bin/env python3
++#!/usr/bin/python3
+ # -*- coding: utf-8 -*-
+ 
+ #######################################################################
